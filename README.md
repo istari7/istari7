@@ -2,7 +2,7 @@
 
 I make data pipelines that don't break at 3am and attribution models that actually tell you where your money went.
 
-Based in London. Currently a Lead Digital Analyst/Analytics Engineer at Mashmetrics, previously helped companies like Royal Canin, Cigna, and a few others figure out what their data is trying to tell them.
+Based in London. Currently a Lead Digital Analyst/Analytics Engineer, previously helped companies like Royal Canin, Cigna, and a few others figure out what their data is trying to tell them.
 
 ## What I do
 
@@ -30,8 +30,8 @@ The AI degree is mostly for fun conversations at parties. The CS degree is what 
 
 ## Currently
 
-Building things at Mashmetrics. Occasionally writing about analytics. Trying to convince people that proper data architecture now saves tears later.
+Building things. Occasionally writing about analytics. Trying to convince people that proper data architecture now saves tears later.
 
 ---
 
-*If you're here from a job listing, [Hiiiii](https://tenor.com/bcrkc.gif) . If you're here because something I built broke, sorry.*
+*If you're here from my content, [Hiiiii](https://tenor.com/bcrkc.gif) . If you're here because something I built broke, sorry.*
